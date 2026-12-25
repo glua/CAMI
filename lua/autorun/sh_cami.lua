@@ -16,7 +16,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ]]
 
 -- Version number in YearMonthDay format.
-local version = 20211019
+local version = 20260927
 
 if CAMI and CAMI.Version >= version then return end
 
